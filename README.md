@@ -14,6 +14,7 @@ These are completion certificates from free, self-paced courses. They show the c
 | Intro to SQL | [Certificate](https://www.kaggle.com/learn/certification/sislabs/intro-to-sql) |
 | Data Visualization | [Certificate](https://www.kaggle.com/learn/certification/sislabs/data-visualization) |
 | Intro to Programming | [Certificate](https://www.kaggle.com/learn/certification/sislabs/intro-to-programming) |
+| Data Cleaning | [Certificate](https://www.kaggle.com/learn/certification/sislabs/data-cleaning) |
 
 ## Cisco Networking Academy
 
