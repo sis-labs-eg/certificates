@@ -15,6 +15,10 @@ These are completion certificates from free, self-paced courses. They show the c
 | Data Visualization | [Certificate](https://www.kaggle.com/learn/certification/sislabs/data-visualization) |
 | Intro to Programming | [Certificate](https://www.kaggle.com/learn/certification/sislabs/intro-to-programming) |
 | Data Cleaning | [Certificate](https://www.kaggle.com/learn/certification/sislabs/data-cleaning) |
+| Intro to Deep Learning | [Certificate](https://www.kaggle.com/learn/certification/sislabs/intro-to-deep-learning) |
+| Feature Engineering | [Certificate](https://www.kaggle.com/learn/certification/sislabs/feature-engineering) |
+| Advanced SQL | [Certificate](https://www.kaggle.com/learn/certification/sislabs/advanced-sql) |
+| Intermediate Machine Learning | [Certificate](https://www.kaggle.com/learn/certification/sislabs/intermediate-machine-learning) |
 
 ## Cisco Networking Academy
 
