@@ -22,4 +22,6 @@ These are completion certificates from free, self-paced courses. They show the c
 
 ## Cisco Networking Academy
 
-Python Essentials 1: in progress. It will be added here with its Credly badge once finished.
+| Course | Completed | Verify |
+| --- | --- | --- |
+| Python Essentials 1 | 4 December 2026 (final exam 100%) | [Credly badge](https://www.credly.com/badges/8bf12d3c-0105-4608-9945-8f4bd87a24a6/public) |
